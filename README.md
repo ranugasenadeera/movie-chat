@@ -1,69 +1,55 @@
-# Welcome to your chatapp project
+# Movie Chat Application
 
-## Project info
+A React + Node.js chat application that integrates with multiple LLM APIs (OpenAI via GitHub Models) for movie-related conversations.
 
-**URL**: https://chatapp.dev/projects/ea62e1c2-66f8-4a80-9818-26f1c9b19048
+## Features
+- Movie-focused AI assistant
+- Real-time chat interface
+- LLM provider support (OpenAI)
+- Responsive React frontend with TypeScript
 
-## How can I edit this code?
+## Setup
 
-There are several ways of editing your application.
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd movie-chat
+   ```
 
-**Use chatapp**
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Simply visit the [chatapp Project](https://chatapp.dev/projects/ea62e1c2-66f8-4a80-9818-26f1c9b19048) and start prompting.
+3. **Environment Configuration**
+   Create a `.env` file in the root directory:
+   ```env
+   GITHUB_TOKEN=your_github_personal_access_token
+   HF_API_TOKEN=your_huggingface_api_token
+   PORT=3000
+   ```
 
-Changes made via chatapp will be committed automatically to this repo.
+4. **Start the application**
+   ```bash
+   # Start the backend server
+   npm run server
+   
+   # In another terminal, start the frontend
+   npm run dev
+   ```
 
-**Use your preferred IDE**
+## API Endpoints
+- `POST /api/chat` - OpenAI chat completion via GitHub Copilot
+- `POST /api/hf-chat` - Hugging Face model inference
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in chatapp.
+## Tech Stack
+- **Frontend**: React, TypeScript, Tailwind CSS
+- **Backend**: Node.js, Express
+- **APIs**: OpenAI (via GitHub)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with .
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [chatapp](https://chatapp.dev/projects/ea62e1c2-66f8-4a80-9818-26f1c9b19048) and click on Share -> Publish.
-
-## I want to use a custom domain - is that possible?
-
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.chatapp.dev/tips-tricks/custom-domain/)
+## Environment Variables
+| Variable | Description |
+|----------|-------------|
+| `GITHUB_TOKEN` | GitHub Personal Access Token for AI model access |
+| `HF_API_TOKEN` | Hugging Face API token for model inference |
+| `PORT` | Server port (default: 3000) |
