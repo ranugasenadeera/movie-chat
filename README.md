@@ -1,6 +1,6 @@
 # Movie Chat Application
 
-A React + Node.js chat application that integrates with multiple LLM APIs (OpenAI via GitHub Models) for movie-related conversations.
+A chat application that integrates with multiple LLM APIs (OpenAI via GitHub Models) for movie-related conversations.
 
 ## Features
 - Movie-focused AI assistant
